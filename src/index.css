@@ -1,0 +1,272 @@
+/* Global styles */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1e1e3f; /* Dark slate background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+}
+
+/* Navbar styles */
+.navbar {
+  background-color: #111;
+  padding: 20px;
+  text-align: center;
+}
+
+.navbar h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.filter-button {
+  padding: 8px 16px;
+  background-color: #3b82f6; /* Tailwind blue-500 */
+  color: white;
+  border: none;
+  border-radius: 9999px; /* full rounded */
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.filter-button:hover {
+  background-color: #2563eb; /* Tailwind blue-600 */
+  transform: translateY(-2px);
+}
+
+
+/* Cards container */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Individual card */
+.card {
+  background-color: #2f2f5f;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  position: relative;
+  max-width: 320px;
+  margin: auto;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-image img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Like Button Wrapper */
+.like-button-container {
+  margin-top: 8px;
+  text-align: right;
+}
+
+/* Like Button Styling */
+.like-button {
+  background-color: white;
+  border: none;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.like-button:hover {
+  transform: scale(1.1);
+}
+
+/* Content Styling */
+.card-content {
+  margin-top: 12px;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.card-description {
+  font-size: 14px;
+  color: #cccccc;
+  line-height: 1.5;
+}
+
+.spinner-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  background-color: #f9fafb;
+}
+
+.spinner {
+  width: 64px;
+  height: 64px;
+  border: 8px solid #e5e7eb; /* light gray */
+  border-top: 8px solid #3b82f6; /* Tailwind blue-500 */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.loading-text {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #374151; /* gray-700 */
+  letter-spacing: 0.5px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.like-button {
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  padding: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.like-button.liked {
+  background-color: #dc2626; /* red */
+  border-color: #dc2626;
+}
+
+.like-button.liked svg {
+  filter: brightness(0) invert(1); /* makes white icon */
+}
+
+.like-button:hover {
+  transform: scale(1.2);
+}
+
+.filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.filter-button {
+  padding: 10px 18px;
+  border-radius: 9999px;
+  border: 2px solid #ccc;
+  background-color: white;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-button:hover {
+  background-color: #f3f3f3;
+  transform: scale(1.05);
+}
+
+/* Highlight selected category */
+.filter-button.active {
+  background-color: #2563eb; /* blue background */
+  color: white;
+  border-color: #2563eb;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.filter-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.filter-button {
+  padding: 10px 16px;
+  border: 2px solid #ccc;
+  border-radius: 20px;
+  background-color: #ffffff;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-button:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+}
+
+.filter-button.active {
+  background-color: #2563eb; /* Highlighted blue background */
+  color: white;
+  border-color: #2563eb;
+  box-shadow: 0px 4px 12px rgba(37, 99, 235, 0.3);
+}
+.filter-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.filter-button {
+  padding: 10px 16px;
+  border: 2px solid #ccc;
+  border-radius: 20px;
+  background-color: #ffffff;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-button:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+}
+
+.filter-button.active {
+  background-color: #2563eb; /* Highlighted blue background */
+  color: white;
+  border-color: #2563eb;
+  box-shadow: 0px 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.filter-button[data-selected="true"] {
+  background-color: #2563eb; /* Tailwind blue-600 */
+  color: white;
+  border-color: #2563eb;
+  box-shadow: 0px 4px 12px rgba(37, 99, 235, 0.3);
+}
